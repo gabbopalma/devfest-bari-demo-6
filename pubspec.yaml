@@ -1,0 +1,7 @@
+name: placemark
+description: A point on the map with a name.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
